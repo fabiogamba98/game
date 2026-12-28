@@ -18,4 +18,4 @@ Everyone needs the same version of the game. The same instructions, in Italian, 
 
 ## Updates
 
-Since version 2026.12.24.1 the game tells you in the menu when a new version is out. Press **Aggiorna** ("Update") and it downloads the new version and restarts.
+The game tells you in the menu when a new version is out. Press **Aggiorna** ("Update") and it downloads the new version and restarts.
